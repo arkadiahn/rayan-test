@@ -1,0 +1,41 @@
+name: Exploration ticket
+description: Find out what you need to know before you can plan the work
+title: "[Explore] "
+labels: ["exploration"]
+projects: ["arkadiahn/3"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Exploration tickets need no branch and no pull request. When you're done, post the result as a comment on this ticket, then close it.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What do you need to find out, and which decision does it feed?
+      placeholder: Choose a Kubernetes deployment tool for the platform.
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      description: What will you do to find it out?
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is included, and what is explicitly out of scope?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected result
+      description: What will you post as a comment on this ticket? For example a short comparison, a summary or a diagram.
+    validations:
+      required: true
